@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!--
+  Minimal support / landing page for 刷迹 (Shuaji). Serves as the App Store
+  Connect "Support URL"; links to the privacy policy and the contact email.
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刷迹 Shuaji · 支持</title>
+<style>
+  :root { --bg:#F7F6F1; --text:#33312A; --muted:#56544B; --accent:#E0631F; --hairline:#E8E6DD; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--text); min-height:100vh;
+    display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  main { max-width:440px; text-align:center; }
+  .logo {
+    width:84px; height:84px; margin:0 auto 18px; background:#FDEADD;
+    border-radius:24px; display:flex; align-items:center; justify-content:center;
+    font-size:40px; color:var(--accent); font-weight:700;
+  }
+  h1 { font-size:26px; margin-bottom:8px; }
+  p { font-size:15px; color:var(--muted); line-height:1.8; }
+  .links { margin-top:26px; display:flex; flex-direction:column; gap:12px; }
+  a.btn {
+    display:block; padding:13px 18px; border-radius:14px; text-decoration:none;
+    font-size:15px; font-weight:600; color:var(--accent);
+    background:#fff; border:1px solid var(--hairline);
+  }
+  a.btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .foot { margin-top:28px; font-size:12.5px; color:#8B887C; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">✓</div>
+  <h1>刷迹 Shuaji</h1>
+  <p>把 Word 题库变成能刷的题。<br>完全离线 · 零收集 · 数据只存在你的设备上。</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:bao307976752@gmail.com">联系我们 bao307976752@gmail.com</a>
+    <a class="btn" href="./privacy-policy.html">隐私政策</a>
+  </div>
+  <p class="foot">© 2026 刷迹 Shuaji</p>
+</main>
+</body>
+</html>
